@@ -53,7 +53,7 @@ This **BMW sales Power BI project** turns 50,000 sales records into a clean, int
 
 ### 1 · Executive Overview
 Sales trend, year over year change, high sales share, sales by fuel type and top models.
-<img src="executive-overview.png" alt="Executive Overview dashboard" width="100%">
+<img src="executive -overview.png" alt="Executive Overview dashboard" width="100%">
 
 ### 2 · Model Performance
 Top and lowest model, model family share, price vs volume and region by model.
